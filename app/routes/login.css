@@ -1,0 +1,161 @@
+.login-page {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+}
+
+.login-layout {
+  width: min(100%, 960px);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+  border: 1px solid #e2e4d8;
+  border-radius: 16px;
+  background: #fbfbf8;
+}
+
+.login-main {
+  padding: clamp(24px, 4vw, 48px);
+}
+
+.login-main .brand {
+  padding: 0;
+}
+
+.login-content {
+  margin-top: clamp(32px, 5vw, 64px);
+}
+
+.login-content .page-heading {
+  margin-bottom: 24px;
+}
+
+.login-content .page-heading p {
+  color: #606b5b;
+  line-height: 1.6;
+}
+
+.login-form {
+  display: grid;
+  gap: 8px;
+}
+
+.login-form label {
+  color: #43543e;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.login-form label:not(:first-child) {
+  margin-top: 8px;
+}
+
+.login-form input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 12px;
+  border: 1px solid #a5afa0;
+  border-radius: 7px;
+  background: #fff;
+}
+
+.login-password {
+  position: relative;
+}
+
+.login-password input {
+  padding-right: 64px;
+}
+
+.login-password button {
+  position: absolute;
+  inset: 2px 2px 2px auto;
+  min-width: 52px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: #43543e;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.login-password button:hover {
+  background: var(--moc-soft);
+}
+
+.login-submit {
+  min-height: 48px;
+  margin-top: 12px;
+}
+
+.login-feedback {
+  margin: 4px 0 0;
+  padding: 10px 12px;
+  border-radius: 7px;
+  background: #f2e7dc;
+  color: #684932;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.account-field-hint {
+  margin: 0;
+  color: #606b5b;
+  font-size: 13px;
+}
+
+.account-switch {
+  margin: 12px 0 0;
+  color: #606b5b;
+  font-size: 13px;
+}
+
+.account-switch a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #43543e;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.account-switch a:focus-visible {
+  outline: 3px solid #bb8053;
+  outline-offset: 3px;
+}
+
+.login-visual {
+  display: flex;
+  align-items: end;
+  padding: 24px;
+  background: #e8ede2 url("https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=700&q=80") center / cover no-repeat;
+}
+
+.login-visual-caption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 16px 20px;
+  border-radius: 8px;
+  color: #43543e;
+  background: #e8ede2;
+}
+
+.login-visual-caption p {
+  margin: 0;
+  font: 600 20px "Playfair Display", serif;
+}
+
+@media (max-width: 680px) {
+  .login-layout {
+    max-width: 440px;
+    grid-template-columns: 1fr;
+  }
+
+  .login-visual {
+    display: none;
+  }
+}

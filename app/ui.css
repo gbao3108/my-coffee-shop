@@ -1,0 +1,134 @@
+:root {
+  --moc-ink: #35462f;
+  --moc-muted: #52624d;
+  --moc-green: #486240;
+  --moc-green-hover: #374e32;
+  --moc-soft: #e8ede2;
+  --moc-surface: #fbfbf8;
+  --moc-border: #dfe5d9;
+  --moc-focus: #a66a3d;
+}
+
+:is(a, button, input, select, textarea):focus-visible {
+  outline: 3px solid var(--moc-focus);
+  outline-offset: 3px;
+}
+
+.storefront-menu,
+.storefront-logout,
+.login-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  transition: background-color .15s ease, border-color .15s ease;
+}
+
+.storefront-menu,
+.login-submit {
+  background: var(--moc-green);
+  color: #fff;
+}
+
+:is(.storefront-menu, .login-submit):hover:not(:disabled) {
+  background: var(--moc-green-hover);
+}
+
+.storefront-logout {
+  border-color: #a7b4a0;
+  background: var(--moc-surface);
+  color: var(--moc-ink);
+}
+
+.storefront-logout:hover:not(:disabled) {
+  border-color: #829778;
+  background: var(--moc-soft);
+}
+
+.storefront-logout.order-cancel {
+  border-color: #c6a491;
+  color: #79452d;
+}
+
+.storefront-logout.order-cancel:hover:not(:disabled) {
+  background: #f2e7dc;
+}
+
+:is(.storefront-menu, .storefront-logout, .login-submit):disabled {
+  cursor: wait;
+  opacity: .65;
+}
+
+.catalogue .filter {
+  min-height: 40px;
+  border-color: var(--moc-border);
+  border-radius: 8px;
+  color: var(--moc-muted);
+  font-size: 12px;
+}
+
+.catalogue .filter:hover {
+  background: var(--moc-soft);
+}
+
+.catalogue .filter.active {
+  border-color: var(--moc-green);
+  background: var(--moc-green);
+  color: #fff;
+}
+
+.catalogue .filter:not(.active) span,
+.catalogue .product-info p {
+  color: var(--moc-muted);
+}
+
+.catalogue .product-card {
+  border-color: var(--moc-border);
+  border-radius: 12px;
+}
+
+.catalogue .product-info p {
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.catalogue .search-wrap input::placeholder {
+  color: #65715e;
+}
+
+.catalogue .search-wrap:focus-within {
+  outline: 2px solid var(--moc-focus);
+  outline-offset: 2px;
+}
+
+.catalogue .search-wrap input:focus-visible {
+  outline: 0;
+}
+
+@media (max-width: 760px) {
+  .sidebar {
+    visibility: hidden;
+  }
+
+  .sidebar-open {
+    visibility: visible;
+  }
+
+  .mobile-menu,
+  .close-menu {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .catalogue .filter {
+    min-height: 44px;
+  }
+}

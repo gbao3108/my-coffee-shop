@@ -1,0 +1,104 @@
+.orders-filters,
+.orders-pagination,
+.orders-status-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.orders-filters a,
+.orders-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 4px 10px;
+  border: 1px solid #dfe7d9;
+  border-radius: 6px;
+  color: #43543e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.orders-filters a[aria-current] {
+  border-color: #566e4f;
+  background: #566e4f;
+  color: #fff;
+}
+
+.orders-badge {
+  background: #e8ede2;
+}
+
+.orders-muted {
+  margin-top: 12px;
+  color: #52624d;
+  font-size: 13px;
+}
+
+.orders-list-price {
+  text-align: right;
+}
+
+.orders-picker {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.orders-picker legend {
+  margin-bottom: 6px;
+  color: #43543e;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.orders-picker .orders-item,
+.orders-lines li,
+.orders-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e2e4d8;
+}
+
+.orders-item small,
+.orders-lines small {
+  display: block;
+  color: #52624d;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.orders-item input {
+  width: 70px;
+}
+
+.orders-lines {
+  margin-top: 12px;
+  color: #43543e;
+  font-size: 14px;
+}
+
+.orders-note {
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  font-size: 14px;
+}
+
+.orders-total {
+  margin: 0;
+  border-bottom: 0;
+  color: #303a2d;
+  font-weight: 700;
+}
+
+.orders-total output,
+.orders-total strong {
+  font: 600 22px "Playfair Display", serif;
+}
+

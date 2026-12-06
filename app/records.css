@@ -1,0 +1,86 @@
+.records-page .page-heading p {
+  color: #52624d;
+}
+
+.records-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0 0 24px;
+  border: 1px solid #dfe7d9;
+  border-radius: 10px;
+  background: #e8ede2;
+}
+
+.records-summary div {
+  display: grid;
+  gap: 4px;
+  padding: clamp(12px, 3vw, 24px);
+  color: #43543e;
+}
+
+.records-summary div + div {
+  border-left: 1px solid #cfdaca;
+}
+
+.records-summary dt {
+  font-size: 13px;
+}
+
+.records-summary dd {
+  grid-row: 1;
+  margin: 0;
+  font: 600 26px "Playfair Display", serif;
+}
+
+.records-search {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 8px;
+}
+
+.records-search .records-filter {
+  grid-column: 1 / -1;
+}
+
+.records-list a {
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+
+.records-list .records-badge {
+  flex-shrink: 0;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #e8ede2;
+  color: #43543e;
+}
+
+.records-list .records-badge[data-level="low"],
+.records-list .records-badge[data-level="empty"] {
+  background: #f2e7dc;
+  color: #684932;
+}
+
+.records-empty,
+.records-feedback {
+  margin: 16px 0 0;
+  color: #52624d;
+  font-size: 14px;
+}
+
+.records-feedback {
+  margin: 0 0 16px;
+}
+
+.records-form-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 360px) {
+  .records-form-pair {
+    grid-template-columns: 1fr;
+  }
+}

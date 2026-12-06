@@ -1,0 +1,127 @@
+.menu-manager-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.menu-manager-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #43543e;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.menu-manager-grid {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 20px;
+}
+
+.menu-manager-panel {
+  min-width: 0;
+  padding: clamp(16px, 3vw, 28px);
+  border: 1px solid var(--moc-border);
+  border-radius: 12px;
+  background: var(--moc-surface);
+}
+
+.menu-manager-panel h2 {
+  color: #303a2d;
+  font: 600 24px "Playfair Display", serif;
+}
+
+.menu-manager-list {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu-manager-list a {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  color: #43543e;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.menu-manager-list a:hover,
+.menu-manager-list a[aria-current="page"] {
+  background: var(--moc-soft);
+}
+
+.menu-manager-list small {
+  display: block;
+  color: #52624d;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.menu-manager-form {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.menu-manager-form label {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #43543e;
+}
+
+.menu-manager-form :is(input:not([type="checkbox"]), select, textarea) {
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid #a5afa0;
+  border-radius: 8px;
+  background: #fff;
+  font: inherit;
+  font-weight: 400;
+}
+
+.menu-manager-form .menu-manager-check {
+  display: flex;
+  align-items: center;
+  min-height: 32px;
+  gap: 10px;
+}
+
+.menu-manager-form .storefront-menu {
+  justify-self: start;
+  margin-top: 0;
+}
+
+.menu-manager-status,
+.menu-manager-error {
+  color: #43543e;
+  font-size: 14px;
+}
+
+.menu-manager-status {
+  margin-bottom: 16px;
+}
+
+.menu-manager-error {
+  padding: 10px 12px;
+  border-radius: 7px;
+  background: #f2e7dc;
+  color: #684932;
+}
+
+@media (max-width: 680px) {
+  .menu-manager-grid {
+    grid-template-columns: 1fr;
+  }
+}
